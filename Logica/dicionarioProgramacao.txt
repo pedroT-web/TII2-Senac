@@ -99,6 +99,13 @@ Arrays
 // Se não existir o valor dentro do array ele retorna -1
 
 =======================================================================================================================================================================================================
+Objetos
+// let nome_objeto = {chave: "Valor", Chave: "Valor"}
+// console.log(nome_objeto) -> Traz o objeto em formato de lista
+// console.log(nome_objeto.item_objeto) -> Traz apenas o item selecionado
+// this -> ele referencia um item do mesmo objeto
+
+=======================================================================================================================================================================================================
 Funcionalidades internas
 // variavel.charAt(0) -> Pega o primeiro caracter da variavel.
 
