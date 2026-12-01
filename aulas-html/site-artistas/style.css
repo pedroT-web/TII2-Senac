@@ -1,0 +1,119 @@
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+
+    background: #212121;
+    background: linear-gradient(90deg, rgba(33, 33, 33, 1) 0%, rgba(75, 75, 75, 1) 50%, rgba(27, 44, 82, 1) 100%);
+}
+
+.container_charles {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background: #1F2726;
+    background: linear-gradient(90deg, rgba(31, 39, 38, 1) 0%, rgba(51, 86, 110, 1) 50%, rgba(25, 87, 86, 1) 100%);
+}
+
+.container_legiao_urbana {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background: #7B6E5C;
+    background: linear-gradient(90deg, rgba(123, 110, 92, 1) 0%, rgba(199, 192, 181, 1) 50%, rgba(78, 78, 78, 1) 100%);
+}
+
+.container_neymar {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    background: #7F7E8E;
+    background: linear-gradient(90deg, rgba(127, 126, 142, 1) 0%, rgba(150, 129, 66, 1) 50%, rgba(11, 46, 156, 1) 100%);
+}
+
+.imagens {
+    width: 450px;
+    height: 550px;
+    border-radius: 20px;
+    transition: 0.2s;
+    cursor: pointer;
+    box-shadow: 0px 0px 12px 0px rgb(20, 20, 20);
+}
+
+.imagens:hover {
+    scale: 1.02;
+    transition: 0.3s;
+}
+
+.nomes_craques {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.nome_craque {
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0;
+
+    color: white;
+}
+
+.frase {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    max-width: 500px;
+    font-style: italic;
+    color: white;
+}
+
+.imagens_craque {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.lista_premios {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    list-style: none;
+}
+
+.titulo_premiacoes {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 24px;
+    margin-top: 30px;
+}
+
+.botao_voltar {
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    width: 100px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 20px;
+}
