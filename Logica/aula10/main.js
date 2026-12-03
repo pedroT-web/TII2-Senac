@@ -59,4 +59,3 @@ let carro1 = {
 }
 
 console.log(carro1.apresentacao())
-
