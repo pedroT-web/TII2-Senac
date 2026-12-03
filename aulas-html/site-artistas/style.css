@@ -111,9 +111,15 @@
 .botao_voltar {
     text-decoration: none;
     color: white;
-    background-color: red;
+    background-color: rgb(194, 25, 25);
     width: 100px;
     text-align: center;
     padding: 10px;
     border-radius: 20px;
+    transition: 0.2s;
+}
+
+.botao_voltar:hover{
+    background-color: rgb(209, 23, 23);
+    transition: 0.2s;
 }
