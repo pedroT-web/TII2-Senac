@@ -1,0 +1,13 @@
+.container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.containers {}
+
+.container_titulo{
+    width: 100%;
+    height: 60px;
+    background-color: #5CDB96 ;
+    color: white;
+}
